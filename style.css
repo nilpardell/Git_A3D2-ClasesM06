@@ -1,0 +1,508 @@
+/* =========================================================
+   ÍNDEX DE PRÀCTIQUES — estil visual
+   Edita aquestes variables per personalitzar el disseny.
+   ========================================================= */
+
+:root {
+  color-scheme: dark;
+  --color-bg: #090a0b;
+  --color-surface: #111315;
+  --color-surface-raised: #171a1d;
+  --color-border: #292e32;
+  --color-text: #f3f5f6;
+  --color-muted: #a4abb1;
+  --color-subtle: #737c83;
+  --color-accent: #dfff00;
+  --color-accent-ink: #101200;
+
+  --font-main: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4.5rem;
+
+  --radius-sm: 0.65rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.35rem;
+  --shadow-card: 0 16px 42px rgb(0 0 0 / 22%);
+  --transition: 180ms ease;
+  --content-width: 1160px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 2rem;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 50% -18rem, rgb(223 255 0 / 7%), transparent 42rem),
+    var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-main);
+  font-size: 1rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 10;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.7rem 1rem;
+  transform: translateY(-160%);
+  border-radius: var(--radius-sm);
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.container {
+  width: min(var(--content-width), calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+/* Capçalera */
+.site-header {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(4rem, 10vw, 7.5rem) 0 clamp(3rem, 7vw, 5rem);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.header-inner {
+  position: relative;
+}
+
+.eyebrow,
+.section-kicker {
+  color: var(--color-accent);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.status-dot {
+  width: 0.48rem;
+  height: 0.48rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 0 14px rgb(223 255 0 / 65%);
+}
+
+h1 {
+  max-width: 850px;
+  margin: 1.2rem 0 0.5rem;
+  font-size: clamp(3rem, 8vw, 6.4rem);
+  font-weight: 780;
+  letter-spacing: -0.075em;
+  line-height: 0.98;
+}
+
+h1 span {
+  color: var(--color-accent);
+}
+
+.course-name {
+  max-width: 680px;
+  margin: 1.3rem 0 0;
+  color: var(--color-muted);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.metadata {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem 2rem;
+  max-width: 900px;
+  margin: 3rem 0 0;
+}
+
+.metadata div {
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.metadata dt {
+  margin-bottom: 0.25rem;
+  color: var(--color-subtle);
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.metadata dd {
+  margin: 0;
+  color: var(--color-text);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+/* Seccions i graella de targetes */
+.main-content {
+  padding-block: var(--space-6);
+}
+
+.section-block + .section-block {
+  margin-top: 5.5rem;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 1.8rem;
+}
+
+.section-kicker {
+  margin: 0 0 0.45rem;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+}
+
+.section-note {
+  max-width: 350px;
+  margin: 0 0 0.15rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-items: stretch;
+}
+
+.project-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(145deg, rgb(255 255 255 / 2%), transparent 55%), var(--color-surface);
+  box-shadow: var(--shadow-card);
+  transition: transform var(--transition), border-color var(--transition), background-color var(--transition);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: rgb(223 255 0 / 48%);
+}
+
+.card-image {
+  display: grid;
+  min-height: 175px;
+  place-items: center;
+  border-bottom: 1px solid var(--color-border);
+  background:
+    linear-gradient(135deg, transparent 48%, rgb(223 255 0 / 5%) 49%, transparent 51%),
+    linear-gradient(45deg, transparent 48%, rgb(255 255 255 / 3%) 49%, transparent 51%),
+    #171a1c;
+  background-size: 34px 34px, 34px 34px, auto;
+}
+
+.image-placeholder span {
+  padding: 0.45rem 0.7rem;
+  border: 1px solid #444b4f;
+  border-radius: 999px;
+  color: #b7c0c5;
+  font-size: 0.67rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+}
+
+/* Quan tinguis una imatge, substitueix el div placeholder per:
+   <img class="card-image" src="assets/img/nom-imatge.jpg"
+        alt="Descripció breu i significativa de la imatge">
+*/
+img.card-image {
+  width: 100%;
+  object-fit: cover;
+}
+
+.card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.35rem;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.7rem;
+  padding: 0.22rem 0.62rem;
+  border: 1px solid rgb(223 255 0 / 32%);
+  border-radius: 999px;
+  background: rgb(223 255 0 / 7%);
+  color: var(--color-accent);
+  font-size: 0.64rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.project-card h3 {
+  margin: 1rem 0 0.3rem;
+  font-size: 1.28rem;
+  font-weight: 720;
+  letter-spacing: -0.035em;
+  line-height: 1.25;
+}
+
+.card-subtitle {
+  margin: 0;
+  color: var(--color-accent);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.card-description {
+  margin: 0.85rem 0 1.2rem;
+  color: var(--color-muted);
+  font-size: 0.88rem;
+}
+
+.resource-list {
+  display: grid;
+  width: 100%;
+  gap: 0.45rem;
+  margin: 0 0 1.4rem;
+  padding: 0;
+  list-style: none;
+}
+
+.resource-list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-text);
+  font-size: 0.86rem;
+  text-decoration-color: #596168;
+  text-underline-offset: 4px;
+  transition: color var(--transition), text-decoration-color var(--transition);
+}
+
+.resource-list a::before {
+  width: 0.32rem;
+  height: 0.32rem;
+  border-radius: 50%;
+  background: var(--color-accent);
+  content: "";
+}
+
+.resource-list a:hover,
+.text-link:hover {
+  color: var(--color-accent);
+  text-decoration-color: var(--color-accent);
+}
+
+.card-footer {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.text-link {
+  color: var(--color-text);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #596168;
+  text-underline-offset: 4px;
+  transition: color var(--transition), text-decoration-color var(--transition);
+}
+
+.text-link span {
+  color: var(--color-accent);
+}
+
+.section-hint {
+  margin: 1rem 0 0;
+  color: var(--color-subtle);
+  font-size: 0.78rem;
+}
+
+.section-hint code {
+  color: var(--color-muted);
+}
+
+.individual-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.individual-card .card-image {
+  min-height: 190px;
+}
+
+.single-link {
+  justify-content: flex-start;
+}
+
+/* Peu de pàgina */
+.site-footer {
+  border-top: 1px solid var(--color-border);
+  background: #070809;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  padding-block: 2.5rem;
+}
+
+.footer-contact,
+.footer-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.45rem;
+}
+
+.footer-title {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.footer-title span {
+  color: var(--color-accent);
+}
+
+.footer-contact a,
+.footer-meta a,
+.footer-meta p {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  text-decoration-color: #596168;
+  text-underline-offset: 4px;
+}
+
+.footer-contact a:hover,
+.footer-meta a:hover {
+  color: var(--color-accent);
+}
+
+.footer-meta {
+  align-items: flex-end;
+  justify-content: flex-end;
+  text-align: right;
+}
+
+/* Tauletes: dues columnes */
+@media (max-width: 900px) {
+  .card-grid,
+  .individual-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metadata {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mòbils: una columna i espais més compactes */
+@media (max-width: 600px) {
+  .container {
+    width: min(100% - 2rem, var(--content-width));
+  }
+
+  .site-header {
+    padding-top: 4rem;
+  }
+
+  .metadata {
+    gap: 1rem;
+    margin-top: 2.2rem;
+  }
+
+  .section-heading {
+    display: block;
+  }
+
+  .section-note {
+    margin-top: 0.8rem;
+  }
+
+  .card-grid,
+  .individual-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-image,
+  .individual-card .card-image {
+    min-height: 185px;
+  }
+
+  .section-block + .section-block {
+    margin-top: 4rem;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+  }
+
+  .footer-meta {
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+/* Respecta la preferència del sistema per reduir el moviment. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
