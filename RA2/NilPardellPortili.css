@@ -1,0 +1,212 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: rgb(255, 242, 215);
+}
+
+header {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    margin: 0 70px;
+}
+
+header ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+header a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header a:hover {
+    color: rgb(214, 61, 38);
+}
+.button { 
+    background-color: rgb(214, 61, 38);
+    color: white;
+    font-weight: bold;
+    text-decoration: none;   
+    padding: 15px 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(214, 61, 38, 0.35);
+    margin: 100px;
+}
+
+.button:hover {
+    background-color: rgb(180, 45, 25);
+    box-shadow: 0 6px 20px rgba(214, 61, 38, 0.5);
+}
+    
+main > section:first-child {
+    text-align: center;
+    padding: 20px 30px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.232);
+    max-width: 900px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+main > section:first-child img {
+    margin: 30px auto;
+    border-radius: 20px;
+    width: 300px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.232);
+}
+
+main h1 {
+    color: rgb(214, 61, 38);
+}
+
+#works h2 {
+    width: 250px;
+    margin: auto;
+    text-align: center;
+    background-color: rgba(214, 61, 38, 0.12);
+    color: rgb(214, 61, 38);
+    padding: 8px 22px;
+    border-radius: 20px;
+    font-size: 25px;
+    margin-top: 30px;
+}
+
+#works .destacat {
+    width: 200px;
+    margin: auto;
+    text-align: center;
+    background-color: rgba(214, 61, 38, 0.12);
+    color: rgb(214, 61, 38);
+    padding: 8px 22px;
+    border-radius: 20px;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+main h4 {
+    width: 130px;
+    margin: auto;
+    text-align: center;
+    background-color: rgba(214, 61, 38, 0.12);
+    color: rgb(214, 61, 38);
+    padding: 8px 22px;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+
+.nom {
+    color: rgb(0, 0, 0);
+    font-size: 35px;
+    font-family: Georgia, serif;
+}
+
+
+.project-list article {
+    background-color: rgb(255, 248, 235);
+    padding: 20px;
+    margin: 30px auto;
+    border-radius: 15px;
+    max-width: 600px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.project-list article img {
+    width: 777px;
+    max-width: 100%;    
+    border-radius: 15px;
+}
+.project-list .recent-projects article img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.project-list article a {
+    background-color: rgb(211, 55, 31);
+    color: white;
+    padding: 7px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.destacado {
+    padding: 5px;
+    margin: 0;
+}
+
+.destacado img {
+    width: 100%;
+}
+
+#works .destacado h3 {
+    font-size: 32px;
+}
+
+#works .destacado p {
+    font-size: 18px;
+}
+
+#works .destacado a {
+    padding: 10px 30px;
+    font-size: 18px;
+}
+
+.recent-projects {
+    display: flex;
+    gap: 20px;
+}
+
+.recent-projects article {
+    flex: 1;
+}
+
+.project-list article a:hover {
+    background-color: rgb(175, 45, 25);
+}
+
+footer {
+    background-color: rgb(255, 255, 255);
+    padding: 1px;
+    margin: 80px 20px 0px 20px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+footer h2 {
+    text-align: center;
+    color: rgb(214, 61, 38);
+}
+
+footer ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    padding: 0;
+    margin: 20px;
+}
+
+footer a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: rgb(214, 61, 38);
+}
